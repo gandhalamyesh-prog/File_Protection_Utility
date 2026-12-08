@@ -1,0 +1,2 @@
+File Protection Utility demonstration file.
+This is fictional sample content created only for testing.
